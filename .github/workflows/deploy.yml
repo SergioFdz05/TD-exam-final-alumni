@@ -6,8 +6,11 @@ on:
       - main
 
 env:
-  PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
-
+  PROJECT_ID: imat-td-2026-202305407
+  GKE_CLUSTER: ex-2025
+  GKE_ZONE: us-central1-c
+  IMAGE_NAME_WEB: us-central1-docker.pkg.dev/imat-td-2026-202305407/prueba-examen/web
+  IMAGE_NAME_STORAGE: us-central1-docker.pkg.dev/imat-td-2026-202305407/prueba-examen/storage
 jobs:
   deploy:
     runs-on: ubuntu-latest
